@@ -23,7 +23,7 @@
 ---
 
 ## 📂 Featured Projects
-- 📊 [Week 1 – Python Basics](#) *(link to repo)*  
+- 📊 [Week 1 – Python Basics](#) *https://github.com/adil-ak/Week1-python-Basics*  
 - 🤖 *Depression Detection Using Hybrid DeepLearning Model*  
 - 📈 *(Customer Purchase Prediction for Classic Jewellery LLC)*  
 
@@ -31,7 +31,7 @@
 
 ## 🌐 Connect With Me
 - **LinkedIn:** http://linkedin.com/in/adil-k-4a82232b2(#)  
-- **GitHub:** adil-ak(#)  
+- **GitHub:** https://github.com/adil-ak(#)  
 - **Portfolio Website:** *(Coming Soon!)*  
 
 ---
